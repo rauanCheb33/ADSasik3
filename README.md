@@ -109,15 +109,6 @@ Because it relies on order to decide which half of the array to discard.
 
 ---
 
-## 📸 Screenshots
-
-(Add screenshots here)
-
-* Program output
-* Different runs with various array sizes
-
----
-
 ## 💡 Reflection
 
 Through this project, I learned how different algorithms behave in practice and how their theoretical complexities affect real execution time. Quick Sort proved to be much more efficient than Bubble Sort, especially for large datasets.
